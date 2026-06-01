@@ -1,0 +1,194 @@
+# === GOOGLE СЕРВІСИ ===
+(^|\.)google\.com$
+(^|\.)google\.com\.ua$
+(^|\.)googleapis\.com$
+(^|\.)googleusercontent\.com$
+(^|\.)gstatic\.com$
+(^|\.)googlevideo\.com$
+(^|\.)googletagmanager\.com$
+(^|\.)accounts\.google\.com$
+(^|\.)oauth2\.googleapis\.com$
+(^|\.)fonts\.googleapis\.com$
+(^|\.)fonts\.gstatic\.com$
+(^|\.)play\.google\.com$
+(^|\.)classroom\.google\.com$
+(^|\.)drive\.google\.com$
+(^|\.)docs\.google\.com$
+(^|\.)meet\.google\.com$
+(^|\.)mail\.google\.com$
+(^|\.)calendar\.google\.com$
+(^|\.)chrome\.google\.com$
+(^|\.)storage\.googleapis\.com$
+
+# === MICROSOFT СЕРВІСИ ===
+(^|\.)microsoft\.com$
+(^|\.)microsoftonline\.com$
+(^|\.)office\.com$
+(^|\.)office365\.com$
+(^|\.)officeapps\.live\.com$
+(^|\.)onedrive\.live\.com$
+(^|\.)sharepoint\.com$
+(^|\.)teams\.microsoft\.com$
+(^|\.)outlook\.com$
+(^|\.)live\.com$
+(^|\.)bing\.com$
+(^|\.)azure\.com$
+(^|\.)azureedge\.net$
+(^|\.)msftconnecttest\.com$
+(^|\.)msecnd\.net$
+(^|\.)skype\.com$
+
+# === CANVA ===
+(^|\.)canva\.com$
+(^|\.)canvausercontent\.com$
+
+# === GYNZY ===
+(^|\.)gynzy\.com$
+
+# === NZ (naurok.com.ua) ===
+(^|\.)naurok\.com\.ua$
+(^|\.)nz\.ua$
+
+# === ВСЕОСВІТА ===
+(^|\.)vseosvita\.ua$
+
+# === НА УРОК ===
+(^|\.)naurok\.com\.ua$
+
+# === WORDWALL ===
+(^|\.)wordwall\.net$
+
+# === CLASSTIME ===
+(^|\.)classtime\.com$
+
+# === KAHOOT ===
+(^|\.)kahoot\.com$
+(^|\.)kahoot\.it$
+
+# === CLASS DOJO ===
+(^|\.)classdojo\.com$
+(^|\.)classdo\.jo$
+
+# === ВШО (Всеукраїнська школа онлайн) ===
+(^|\.)vso\.in\.ua$
+(^|\.)schoollife\.org\.ua$
+
+# === SCRATCH ===
+(^|\.)scratch\.mit\.edu$
+(^|\.)scratchr2\.org$
+
+# === WIKIPEDIA ===
+(^|\.)wikipedia\.org$
+(^|\.)wikimedia\.org$
+(^|\.)wikidata\.org$
+(^|\.)wikimediafoundation\.org$
+
+# === МОН УКРАЇНИ ===
+(^|\.)mon\.gov\.ua$
+
+# === TINKERCAD ===
+(^|\.)tinkercad\.com$
+(^|\.)autodesk\.com$
+(^|\.)autodeskstatic\.com$
+
+# === UKR.NET ===
+(^|\.)ukr\.net$
+(^|\.)mail\.ukr\.net$
+
+# === LEARNINGAPPS ===
+(^|\.)learningapps\.org$
+
+# === ПУСТУНЧИК ===
+(^|\.)pustunchyk\.com$
+
+# === КЛАВІАТУРНІ ТРЕНАЖЕРИ ===
+(^|\.)klavogonki\.ru$
+(^|\.)keybr\.com$
+(^|\.)typing\.com$
+(^|\.)typeracer\.com$
+(^|\.)10fastfingers\.com$
+(^|\.)ratatype\.com$
+(^|\.)klava\.org$
+
+# === DAT.A (data.gov.ua або подібне) ===
+(^|\.)data\.gov\.ua$
+
+# === POLLYPAD ===
+(^|\.)pollypad\.co$
+
+# === GEOGEBRA ===
+(^|\.)geogebra\.org$
+
+# === DESMOS ===
+(^|\.)desmos\.com$
+
+# === ASTRA (astra.in.ua або astra.edu.ua) ===
+(^|\.)astra\.in\.ua$
+(^|\.)astra\.edu\.ua$
+
+# === BLOCKLY ===
+(^|\.)blockly\.games$
+(^|\.)blockly-games\.appspot\.com$
+
+# === CODE.ORG ===
+(^|\.)code\.org$
+(^|\.)studio\.code\.org$
+(^|\.)hourofcode\.com$
+
+# === GITHUB ===
+(^|\.)github\.com$
+(^|\.)githubusercontent\.com$
+(^|\.)githubassets\.com$
+(^|\.)github\.io$
+
+# === ITNAUKA.ORG ===
+(^|\.)itnauka\.org$
+
+# === XTILES ===
+(^|\.)xtiles\.app$
+
+# === IZZI ===
+(^|\.)izzi\.ua$
+
+# === РАНОК (ranok.com.ua) ===
+(^|\.)ranok\.com\.ua$
+
+# === ГЕНЕЗА ===
+(^|\.)geneza\.ua$
+
+# === PHET (COLORADO) ===
+(^|\.)phet\.colorado\.edu$
+
+# === BRAINSCAPE ===
+(^|\.)brainscape\.com$
+
+# === КАРТА ПОВІТРЯНИХ ТРИВОГ ===
+(^|\.)alerts\.in\.ua$
+(^|\.)ukrainealarm\.com$
+
+# === LOGICLIKE ===
+(^|\.)logiclike\.com$
+
+# === PLICKERS ===
+(^|\.)plickers\.com$
+
+# === MENTIMETER ===
+(^|\.)mentimeter\.com$
+(^|\.)menti\.com$
+
+# === SIGNAL ===
+(^|\.)signal\.org$
+(^|\.)whispersystems\.org$
+
+# === ЗАГАЛЬНА ІНФРАСТРУКТУРА (CDN, авторизація) ===
+(^|\.)cloudflare\.com$
+(^|\.)cloudflareinsights\.com$
+(^|\.)amazonaws\.com$
+(^|\.)fastly\.net$
+(^|\.)akamaied\.net$
+(^|\.)akamaihd\.net$
+(^|\.)jsdelivr\.net$
+(^|\.)unpkg\.com$
+(^|\.)auth0\.com$
+(^|\.)recaptcha\.net$
+(^|\.)gstatic\.com$
